@@ -6,6 +6,24 @@ A simulated monitoring prototype for sensor acquisition, synthetic vibration ana
 
 ![Wokwi circuit](docs/screenshots/circuit_configuration.png)
 
+
+## Live Wokwi Simulations
+
+### 1. Monitoring & Alarm Verification
+
+[▶ Run Monitoring Demo](https://wokwi.com/projects/482189496518151169)
+
+Demonstrates sensor monitoring, synthetic vibration RMS analysis, sampling performance, and alarm persistence.
+
+### 2. Fault Injection & Recovery
+
+[▶ Run Fault Injection Demo](https://wokwi.com/projects/481382807661317121)
+
+Demonstrates I2C communication failures, invalid sensor readings, controlled blocking delays, and recovery verification.
+
+Both simulations use Wokwi virtual hardware. The reported experimental results are based on archived Wokwi test runs.
+
+
 ## Quick start (reproduce the supplied data and charts)
 
 Python 3.12 recommended. From the project root:
