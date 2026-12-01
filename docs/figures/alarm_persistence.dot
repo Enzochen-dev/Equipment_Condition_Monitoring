@@ -1,0 +1,4 @@
+digraph G { graph [bgcolor="white",pad="0.2",nodesep="0.25",ranksep="0.4"]; node [shape=box,style="rounded,filled",fillcolor="#eef4f8",color="#54728a",fontname="DejaVu Sans",fontsize=11,margin="0.14,0.10"]; edge [color="#54728a",fontname="DejaVu Sans",fontsize=9];rankdir=TB; s [label="Classify current valid RMS"]; h [label="Higher than confirmed?",shape=diamond]; p [label="Same pending level?
+Increment count; else restart at 1"]; n [label="Count >= 3?",shape=diamond]; c [label="Confirm higher level; clear pending"]; k [label="Keep confirmed level"]; b [label="Equal / lower:
+clear pending; lower immediately"]; o [label="Combine with temperature + validity
+Output final status"]; s->h; h->p [label="Yes"]; h->b [label="No"]; p->n; n->c [label="Yes"]; n->k [label="No"]; c->o;k->o;b->o;}

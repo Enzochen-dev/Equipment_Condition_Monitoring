@@ -1,0 +1,1044 @@
+```
+MPU6050 FOUND!
+AUTO TEST SEQUENCE: ON
+====== EQUIPMENT MONITOR ======
+Test Window: 1
+Test Amplitude: 0.30 g
+Fault Case: BASELINE_RECOVERY
+MPU Read Attempts: 100
+MPU Read Errors: 0
+DHT Valid: 0
+Injected Delay: 0 ms
+MPU X: 0.00 g | Y: 0.00 g | Z: 1.00 g
+Samples: 100
+Effective Rate: 100.0 Hz
+Avg Interval: 10.00 ms
+Min Interval: 9.99 ms
+Max Interval: 10.01 ms
+--- SYNTHETIC X TEST ---
+Synthetic Min: -0.30 g
+Synthetic Max: 0.30 g
+Synthetic RMS: 0.212 g
+Instant Vibration: NORMAL
+Vibration Status: NORMAL
+Persistence: CLEAR
+Final LED Status: NO DATA
+Measured Period: 200.00 ms
+Estimated Frequency: 5.00 Hz
+===============================
+CSV,1,1569,nan,nan,0,NO_VALID_DATA,0.000,0.000,1.000,1,100,100.0,10.00,9.99,10.01,0.30,0.212,5.00,1,NORMAL,NORMAL,0,0,NO DATA
+DIAG,1,BASELINE_RECOVERY,100,0,0,0
+Temperature: 39.20 C
+Humidity: 50.5 %
+DHT Read Time: 5.61 ms
+Status: NORMAL
+====== EQUIPMENT MONITOR ======
+Test Window: 2
+Test Amplitude: 0.30 g
+Fault Case: BASELINE_RECOVERY
+MPU Read Attempts: 94
+MPU Read Errors: 0
+DHT Valid: 1
+Injected Delay: 0 ms
+MPU X: 0.00 g | Y: 0.00 g | Z: 1.00 g
+Samples: 94
+Effective Rate: 94.0 Hz
+Avg Interval: 10.54 ms
+Min Interval: 9.15 ms
+Max Interval: 61.85 ms
+--- SYNTHETIC X TEST ---
+Synthetic Min: -0.30 g
+Synthetic Max: 0.30 g
+Synthetic RMS: 0.212 g
+Instant Vibration: NORMAL
+Vibration Status: NORMAL
+Persistence: CLEAR
+Final LED Status: NORMAL
+Measured Period: 200.25 ms
+Estimated Frequency: 4.99 Hz
+===============================
+CSV,2,2569,39.20,50.5,1,NORMAL,0.000,0.000,1.000,1,94,94.0,10.54,9.15,61.85,0.30,0.212,4.99,1,NORMAL,NORMAL,0,0,NORMAL
+DIAG,2,BASELINE_RECOVERY,94,0,1,0
+====== EQUIPMENT MONITOR ======
+Test Window: 3
+Test Amplitude: 0.30 g
+Fault Case: BASELINE_RECOVERY
+MPU Read Attempts: 93
+MPU Read Errors: 0
+DHT Valid: 1
+Injected Delay: 0 ms
+MPU X: 0.00 g | Y: 0.00 g | Z: 1.00 g
+Samples: 93
+Effective Rate: 93.0 Hz
+Avg Interval: 10.85 ms
+Min Interval: 9.77 ms
+Max Interval: 89.23 ms
+--- SYNTHETIC X TEST ---
+Synthetic Min: -0.30 g
+Synthetic Max: 0.30 g
+Synthetic RMS: 0.210 g
+Instant Vibration: NORMAL
+Vibration Status: NORMAL
+Persistence: CLEAR
+Final LED Status: NORMAL
+Measured Period: 199.83 ms
+Estimated Frequency: 5.00 Hz
+===============================
+CSV,3,3569,39.20,50.5,1,NORMAL,0.000,0.000,1.000,1,93,93.0,10.85,9.77,89.23,0.30,0.210,5.00,1,NORMAL,NORMAL,0,0,NORMAL
+DIAG,3,BASELINE_RECOVERY,93,0,1,0
+Temperature: 39.20 C
+Humidity: 50.5 %
+DHT Read Time: 5.61 ms
+Status: NORMAL
+====== EQUIPMENT MONITOR ======
+Test Window: 4
+Test Amplitude: 0.30 g
+Fault Case: BASELINE_RECOVERY
+MPU Read Attempts: 94
+MPU Read Errors: 0
+DHT Valid: 1
+Injected Delay: 0 ms
+MPU X: 0.00 g | Y: 0.00 g | Z: 1.00 g
+Samples: 94
+Effective Rate: 94.0 Hz
+Avg Interval: 10.56 ms
+Min Interval: 9.94 ms
+Max Interval: 63.06 ms
+--- SYNTHETIC X TEST ---
+Synthetic Min: -0.30 g
+Synthetic Max: 0.30 g
+Synthetic RMS: 0.211 g
+Instant Vibration: NORMAL
+Vibration Status: NORMAL
+Persistence: CLEAR
+Final LED Status: NORMAL
+Measured Period: 200.75 ms
+Estimated Frequency: 4.98 Hz
+===============================
+CSV,4,4569,39.20,50.5,1,NORMAL,0.000,0.000,1.000,1,94,94.0,10.56,9.94,63.06,0.30,0.211,4.98,1,NORMAL,NORMAL,0,0,NORMAL
+DIAG,4,BASELINE_RECOVERY,94,0,1,0
+====== EQUIPMENT MONITOR ======
+Test Window: 5
+Test Amplitude: 0.30 g
+Fault Case: BASELINE_RECOVERY
+MPU Read Attempts: 93
+MPU Read Errors: 0
+DHT Valid: 1
+Injected Delay: 0 ms
+MPU X: 0.00 g | Y: 0.00 g | Z: 1.00 g
+Samples: 93
+Effective Rate: 93.0 Hz
+Avg Interval: 10.83 ms
+Min Interval: 9.80 ms
+Max Interval: 87.20 ms
+--- SYNTHETIC X TEST ---
+Synthetic Min: -0.30 g
+Synthetic Max: 0.30 g
+Synthetic RMS: 0.210 g
+Instant Vibration: NORMAL
+Vibration Status: NORMAL
+Persistence: CLEAR
+Final LED Status: NORMAL
+Measured Period: 199.50 ms
+Estimated Frequency: 5.01 Hz
+===============================
+CSV,5,5569,39.20,50.5,1,NORMAL,0.000,0.000,1.000,1,93,93.0,10.83,9.80,87.20,0.30,0.210,5.01,1,NORMAL,NORMAL,0,0,NORMAL
+DIAG,5,BASELINE_RECOVERY,93,0,1,0
+Temperature: 39.20 C
+Humidity: 50.5 %
+DHT Read Time: 5.61 ms
+Status: NORMAL
+====== EQUIPMENT MONITOR ======
+Test Window: 6
+Test Amplitude: 0.30 g
+Fault Case: I2C_FAILURE
+MPU Read Attempts: 94
+MPU Read Errors: 94
+DHT Valid: 1
+Injected Delay: 0 ms
+MPU: NO VALID DATA
+Samples: 0
+Effective Rate: 0.0 Hz
+--- SYNTHETIC X TEST ---
+Synthetic RMS: NO DATA
+Vibration Status: NO DATA
+Final LED Status: NO DATA
+Frequency: collecting data
+===============================
+CSV,6,6569,39.20,50.5,1,NORMAL,nan,nan,nan,0,0,0.0,nan,nan,nan,0.30,nan,nan,0,NO_DATA,NORMAL,0,0,NO DATA
+DIAG,6,I2C_FAILURE,94,94,1,0
+====== EQUIPMENT MONITOR ======
+Test Window: 7
+Test Amplitude: 0.30 g
+Fault Case: I2C_FAILURE
+MPU Read Attempts: 95
+MPU Read Errors: 95
+DHT Valid: 1
+Injected Delay: 0 ms
+MPU: NO VALID DATA
+Samples: 0
+Effective Rate: 0.0 Hz
+--- SYNTHETIC X TEST ---
+Synthetic RMS: NO DATA
+Vibration Status: NO DATA
+Final LED Status: NO DATA
+Frequency: collecting data
+===============================
+CSV,7,7569,39.20,50.5,1,NORMAL,nan,nan,nan,0,0,0.0,nan,nan,nan,0.30,nan,nan,0,NO_DATA,NORMAL,0,0,NO DATA
+DIAG,7,I2C_FAILURE,95,95,1,0
+Temperature: 39.20 C
+Humidity: 50.5 %
+DHT Read Time: 5.20 ms
+Status: NORMAL
+====== EQUIPMENT MONITOR ======
+Test Window: 8
+Test Amplitude: 0.30 g
+Fault Case: I2C_FAILURE
+MPU Read Attempts: 97
+MPU Read Errors: 97
+DHT Valid: 1
+Injected Delay: 0 ms
+MPU: NO VALID DATA
+Samples: 0
+Effective Rate: 0.0 Hz
+--- SYNTHETIC X TEST ---
+Synthetic RMS: NO DATA
+Vibration Status: NO DATA
+Final LED Status: NO DATA
+Frequency: collecting data
+===============================
+CSV,8,8569,39.20,50.5,1,NORMAL,nan,nan,nan,0,0,0.0,nan,nan,nan,0.30,nan,nan,0,NO_DATA,NORMAL,0,0,NO DATA
+DIAG,8,I2C_FAILURE,97,97,1,0
+====== EQUIPMENT MONITOR ======
+Test Window: 9
+Test Amplitude: 0.30 g
+Fault Case: I2C_FAILURE
+MPU Read Attempts: 95
+MPU Read Errors: 95
+DHT Valid: 1
+Injected Delay: 0 ms
+MPU: NO VALID DATA
+Samples: 0
+Effective Rate: 0.0 Hz
+--- SYNTHETIC X TEST ---
+Synthetic RMS: NO DATA
+Vibration Status: NO DATA
+Final LED Status: NO DATA
+Frequency: collecting data
+===============================
+CSV,9,9569,39.20,50.5,1,NORMAL,nan,nan,nan,0,0,0.0,nan,nan,nan,0.30,nan,nan,0,NO_DATA,NORMAL,0,0,NO DATA
+DIAG,9,I2C_FAILURE,95,95,1,0
+Temperature: 39.20 C
+Humidity: 50.5 %
+DHT Read Time: 6.11 ms
+Status: NORMAL
+====== EQUIPMENT MONITOR ======
+Test Window: 10
+Test Amplitude: 0.30 g
+Fault Case: BASELINE_RECOVERY
+MPU Read Attempts: 97
+MPU Read Errors: 0
+DHT Valid: 1
+Injected Delay: 0 ms
+MPU X: 0.00 g | Y: 0.00 g | Z: 1.00 g
+Samples: 97
+Effective Rate: 97.0 Hz
+Avg Interval: 9.99 ms
+Min Interval: 9.40 ms
+Max Interval: 10.01 ms
+--- SYNTHETIC X TEST ---
+Synthetic Min: -0.30 g
+Synthetic Max: 0.30 g
+Synthetic RMS: 0.213 g
+Instant Vibration: NORMAL
+Vibration Status: NORMAL
+Persistence: CLEAR
+Final LED Status: NORMAL
+Measured Period: 200.00 ms
+Estimated Frequency: 5.00 Hz
+===============================
+CSV,10,10569,39.20,50.5,1,NORMAL,0.000,0.000,1.000,1,97,97.0,9.99,9.40,10.01,0.30,0.213,5.00,1,NORMAL,NORMAL,0,0,NORMAL
+DIAG,10,BASELINE_RECOVERY,97,0,1,0
+====== EQUIPMENT MONITOR ======
+Test Window: 11
+Test Amplitude: 0.30 g
+Fault Case: BASELINE_RECOVERY
+MPU Read Attempts: 92
+MPU Read Errors: 0
+DHT Valid: 1
+Injected Delay: 0 ms
+MPU X: 0.00 g | Y: 0.00 g | Z: 1.00 g
+Samples: 92
+Effective Rate: 92.0 Hz
+Avg Interval: 10.78 ms
+Min Interval: 9.81 ms
+Max Interval: 82.19 ms
+--- SYNTHETIC X TEST ---
+Synthetic Min: -0.30 g
+Synthetic Max: 0.30 g
+Synthetic RMS: 0.211 g
+Instant Vibration: NORMAL
+Vibration Status: NORMAL
+Persistence: CLEAR
+Final LED Status: NORMAL
+Measured Period: 200.50 ms
+Estimated Frequency: 4.99 Hz
+===============================
+CSV,11,11569,39.20,50.5,1,NORMAL,0.000,0.000,1.000,1,92,92.0,10.78,9.81,82.19,0.30,0.211,4.99,1,NORMAL,NORMAL,0,0,NORMAL
+DIAG,11,BASELINE_RECOVERY,92,0,1,0
+Temperature: 39.20 C
+Humidity: 50.5 %
+DHT Read Time: 5.61 ms
+Status: NORMAL
+====== EQUIPMENT MONITOR ======
+Test Window: 12
+Test Amplitude: 0.30 g
+Fault Case: BASELINE_RECOVERY
+MPU Read Attempts: 94
+MPU Read Errors: 0
+DHT Valid: 1
+Injected Delay: 0 ms
+MPU X: 0.00 g | Y: 0.00 g | Z: 1.00 g
+Samples: 94
+Effective Rate: 94.0 Hz
+Avg Interval: 10.63 ms
+Min Interval: 9.33 ms
+Max Interval: 69.67 ms
+--- SYNTHETIC X TEST ---
+Synthetic Min: -0.30 g
+Synthetic Max: 0.30 g
+Synthetic RMS: 0.212 g
+Instant Vibration: NORMAL
+Vibration Status: NORMAL
+Persistence: CLEAR
+Final LED Status: NORMAL
+Measured Period: 199.80 ms
+Estimated Frequency: 5.00 Hz
+===============================
+CSV,12,12569,39.20,50.5,1,NORMAL,0.000,0.000,1.000,1,94,94.0,10.63,9.33,69.67,0.30,0.212,5.00,1,NORMAL,NORMAL,0,0,NORMAL
+DIAG,12,BASELINE_RECOVERY,94,0,1,0
+====== EQUIPMENT MONITOR ======
+Test Window: 13
+Test Amplitude: 0.30 g
+Fault Case: BASELINE_RECOVERY
+MPU Read Attempts: 93
+MPU Read Errors: 0
+DHT Valid: 1
+Injected Delay: 0 ms
+MPU X: 0.00 g | Y: 0.00 g | Z: 1.00 g
+Samples: 93
+Effective Rate: 93.0 Hz
+Avg Interval: 10.85 ms
+Min Interval: 9.70 ms
+Max Interval: 89.31 ms
+--- SYNTHETIC X TEST ---
+Synthetic Min: -0.30 g
+Synthetic Max: 0.30 g
+Synthetic RMS: 0.210 g
+Instant Vibration: NORMAL
+Vibration Status: NORMAL
+Persistence: CLEAR
+Final LED Status: NORMAL
+Measured Period: 199.83 ms
+Estimated Frequency: 5.00 Hz
+===============================
+CSV,13,13569,39.20,50.5,1,NORMAL,0.000,0.000,1.000,1,93,93.0,10.85,9.70,89.31,0.30,0.210,5.00,1,NORMAL,NORMAL,0,0,NORMAL
+DIAG,13,BASELINE_RECOVERY,93,0,1,0
+Temperature: nan C
+Humidity: nan %
+DHT Read Time: 5.61 ms
+Status: SENSOR ERROR
+====== EQUIPMENT MONITOR ======
+Test Window: 14
+Test Amplitude: 0.30 g
+Fault Case: DHT_FAILURE
+MPU Read Attempts: 94
+MPU Read Errors: 0
+DHT Valid: 0
+Injected Delay: 0 ms
+MPU X: 0.00 g | Y: 0.00 g | Z: 1.00 g
+Samples: 94
+Effective Rate: 94.0 Hz
+Avg Interval: 10.56 ms
+Min Interval: 9.93 ms
+Max Interval: 63.06 ms
+--- SYNTHETIC X TEST ---
+Synthetic Min: -0.30 g
+Synthetic Max: 0.30 g
+Synthetic RMS: 0.211 g
+Instant Vibration: NORMAL
+Vibration Status: NORMAL
+Persistence: CLEAR
+Final LED Status: NO DATA
+Measured Period: 200.75 ms
+Estimated Frequency: 4.98 Hz
+===============================
+CSV,14,14569,nan,nan,0,NO_VALID_DATA,0.000,0.000,1.000,1,94,94.0,10.56,9.93,63.06,0.30,0.211,4.98,1,NORMAL,NORMAL,0,0,NO DATA
+DIAG,14,DHT_FAILURE,94,0,0,0
+====== EQUIPMENT MONITOR ======
+Test Window: 15
+Test Amplitude: 0.30 g
+Fault Case: DHT_FAILURE
+MPU Read Attempts: 93
+MPU Read Errors: 0
+DHT Valid: 0
+Injected Delay: 0 ms
+MPU X: 0.00 g | Y: 0.00 g | Z: 1.00 g
+Samples: 93
+Effective Rate: 93.0 Hz
+Avg Interval: 10.81 ms
+Min Interval: 9.45 ms
+Max Interval: 85.55 ms
+--- SYNTHETIC X TEST ---
+Synthetic Min: -0.30 g
+Synthetic Max: 0.30 g
+Synthetic RMS: 0.210 g
+Instant Vibration: NORMAL
+Vibration Status: NORMAL
+Persistence: CLEAR
+Final LED Status: NO DATA
+Measured Period: 201.00 ms
+Estimated Frequency: 4.98 Hz
+===============================
+CSV,15,15569,nan,nan,0,NO_VALID_DATA,0.000,0.000,1.000,1,93,93.0,10.81,9.45,85.55,0.30,0.210,4.98,1,NORMAL,NORMAL,0,0,NO DATA
+DIAG,15,DHT_FAILURE,93,0,0,0
+Temperature: nan C
+Humidity: nan %
+DHT Read Time: 6.12 ms
+Status: SENSOR ERROR
+====== EQUIPMENT MONITOR ======
+Test Window: 16
+Test Amplitude: 0.30 g
+Fault Case: DHT_FAILURE
+MPU Read Attempts: 95
+MPU Read Errors: 0
+DHT Valid: 0
+Injected Delay: 0 ms
+MPU X: 0.00 g | Y: 0.00 g | Z: 1.00 g
+Samples: 95
+Effective Rate: 95.0 Hz
+Avg Interval: 10.55 ms
+Min Interval: 9.21 ms
+Max Interval: 62.79 ms
+--- SYNTHETIC X TEST ---
+Synthetic Min: -0.30 g
+Synthetic Max: 0.30 g
+Synthetic RMS: 0.211 g
+Instant Vibration: NORMAL
+Vibration Status: NORMAL
+Persistence: CLEAR
+Final LED Status: NO DATA
+Measured Period: 198.66 ms
+Estimated Frequency: 5.03 Hz
+===============================
+CSV,16,16569,nan,nan,0,NO_VALID_DATA,0.000,0.000,1.000,1,95,95.0,10.55,9.21,62.79,0.30,0.211,5.03,1,NORMAL,NORMAL,0,0,NO DATA
+DIAG,16,DHT_FAILURE,95,0,0,0
+====== EQUIPMENT MONITOR ======
+Test Window: 17
+Test Amplitude: 0.30 g
+Fault Case: DHT_FAILURE
+MPU Read Attempts: 93
+MPU Read Errors: 0
+DHT Valid: 0
+Injected Delay: 0 ms
+MPU X: 0.00 g | Y: 0.00 g | Z: 1.00 g
+Samples: 93
+Effective Rate: 93.0 Hz
+Avg Interval: 10.75 ms
+Min Interval: 9.30 ms
+Max Interval: 80.72 ms
+--- SYNTHETIC X TEST ---
+Synthetic Min: -0.30 g
+Synthetic Max: 0.30 g
+Synthetic RMS: 0.210 g
+Instant Vibration: NORMAL
+Vibration Status: NORMAL
+Persistence: CLEAR
+Final LED Status: NO DATA
+Measured Period: 200.00 ms
+Estimated Frequency: 5.00 Hz
+===============================
+CSV,17,17569,nan,nan,0,NO_VALID_DATA,0.000,0.000,1.000,1,93,93.0,10.75,9.30,80.72,0.30,0.210,5.00,1,NORMAL,NORMAL,0,0,NO DATA
+DIAG,17,DHT_FAILURE,93,0,0,0
+Temperature: nan C
+Humidity: nan %
+DHT Read Time: 5.61 ms
+Status: SENSOR ERROR
+====== EQUIPMENT MONITOR ======
+Test Window: 18
+Test Amplitude: 0.30 g
+Fault Case: DHT_FAILURE
+MPU Read Attempts: 94
+MPU Read Errors: 0
+DHT Valid: 0
+Injected Delay: 0 ms
+MPU X: 0.00 g | Y: 0.00 g | Z: 1.00 g
+Samples: 94
+Effective Rate: 94.0 Hz
+Avg Interval: 10.55 ms
+Min Interval: 9.82 ms
+Max Interval: 62.17 ms
+--- SYNTHETIC X TEST ---
+Synthetic Min: -0.30 g
+Synthetic Max: 0.30 g
+Synthetic RMS: 0.211 g
+Instant Vibration: NORMAL
+Vibration Status: NORMAL
+Persistence: CLEAR
+Final LED Status: NO DATA
+Measured Period: 200.50 ms
+Estimated Frequency: 4.99 Hz
+===============================
+CSV,18,18569,nan,nan,0,NO_VALID_DATA,0.000,0.000,1.000,1,94,94.0,10.55,9.82,62.17,0.30,0.211,4.99,1,NORMAL,NORMAL,0,0,NO DATA
+DIAG,18,DHT_FAILURE,94,0,0,0
+====== EQUIPMENT MONITOR ======
+Test Window: 19
+Test Amplitude: 0.30 g
+Fault Case: DHT_FAILURE
+MPU Read Attempts: 93
+MPU Read Errors: 0
+DHT Valid: 0
+Injected Delay: 0 ms
+MPU X: 0.00 g | Y: 0.00 g | Z: 1.00 g
+Samples: 93
+Effective Rate: 93.0 Hz
+Avg Interval: 10.82 ms
+Min Interval: 9.14 ms
+Max Interval: 86.86 ms
+--- SYNTHETIC X TEST ---
+Synthetic Min: -0.30 g
+Synthetic Max: 0.30 g
+Synthetic RMS: 0.210 g
+Instant Vibration: NORMAL
+Vibration Status: NORMAL
+Persistence: CLEAR
+Final LED Status: NO DATA
+Measured Period: 201.20 ms
+Estimated Frequency: 4.97 Hz
+===============================
+CSV,19,19569,nan,nan,0,NO_VALID_DATA,0.000,0.000,1.000,1,93,93.0,10.82,9.14,86.86,0.30,0.210,4.97,1,NORMAL,NORMAL,0,0,NO DATA
+DIAG,19,DHT_FAILURE,93,0,0,0
+Temperature: 39.20 C
+Humidity: 50.5 %
+DHT Read Time: 6.11 ms
+Status: NORMAL
+====== EQUIPMENT MONITOR ======
+Test Window: 20
+Test Amplitude: 0.30 g
+Fault Case: BASELINE_RECOVERY
+MPU Read Attempts: 95
+MPU Read Errors: 0
+DHT Valid: 1
+Injected Delay: 0 ms
+MPU X: 0.00 g | Y: 0.00 g | Z: 1.00 g
+Samples: 95
+Effective Rate: 95.0 Hz
+Avg Interval: 10.55 ms
+Min Interval: 9.12 ms
+Max Interval: 62.88 ms
+--- SYNTHETIC X TEST ---
+Synthetic Min: -0.30 g
+Synthetic Max: 0.30 g
+Synthetic RMS: 0.211 g
+Instant Vibration: NORMAL
+Vibration Status: NORMAL
+Persistence: CLEAR
+Final LED Status: NORMAL
+Measured Period: 198.67 ms
+Estimated Frequency: 5.03 Hz
+===============================
+CSV,20,20569,39.20,50.5,1,NORMAL,0.000,0.000,1.000,1,95,95.0,10.55,9.12,62.88,0.30,0.211,5.03,1,NORMAL,NORMAL,0,0,NORMAL
+DIAG,20,BASELINE_RECOVERY,95,0,1,0
+====== EQUIPMENT MONITOR ======
+Test Window: 21
+Test Amplitude: 0.30 g
+Fault Case: BASELINE_RECOVERY
+MPU Read Attempts: 92
+MPU Read Errors: 0
+DHT Valid: 1
+Injected Delay: 0 ms
+MPU X: 0.00 g | Y: 0.00 g | Z: 1.00 g
+Samples: 92
+Effective Rate: 92.0 Hz
+Avg Interval: 10.78 ms
+Min Interval: 9.80 ms
+Max Interval: 82.20 ms
+--- SYNTHETIC X TEST ---
+Synthetic Min: -0.30 g
+Synthetic Max: 0.30 g
+Synthetic RMS: 0.211 g
+Instant Vibration: NORMAL
+Vibration Status: NORMAL
+Persistence: CLEAR
+Final LED Status: NORMAL
+Measured Period: 200.50 ms
+Estimated Frequency: 4.99 Hz
+===============================
+CSV,21,21569,39.20,50.5,1,NORMAL,0.000,0.000,1.000,1,92,92.0,10.78,9.80,82.20,0.30,0.211,4.99,1,NORMAL,NORMAL,0,0,NORMAL
+DIAG,21,BASELINE_RECOVERY,92,0,1,0
+Temperature: 39.20 C
+Humidity: 50.5 %
+DHT Read Time: 5.62 ms
+Status: NORMAL
+====== EQUIPMENT MONITOR ======
+Test Window: 22
+Test Amplitude: 0.30 g
+Fault Case: BASELINE_RECOVERY
+MPU Read Attempts: 94
+MPU Read Errors: 0
+DHT Valid: 1
+Injected Delay: 0 ms
+MPU X: 0.00 g | Y: 0.00 g | Z: 1.00 g
+Samples: 94
+Effective Rate: 94.0 Hz
+Avg Interval: 10.63 ms
+Min Interval: 9.37 ms
+Max Interval: 69.63 ms
+--- SYNTHETIC X TEST ---
+Synthetic Min: -0.30 g
+Synthetic Max: 0.30 g
+Synthetic RMS: 0.212 g
+Instant Vibration: NORMAL
+Vibration Status: NORMAL
+Persistence: CLEAR
+Final LED Status: NORMAL
+Measured Period: 199.80 ms
+Estimated Frequency: 5.01 Hz
+===============================
+CSV,22,22569,39.20,50.5,1,NORMAL,0.000,0.000,1.000,1,94,94.0,10.63,9.37,69.63,0.30,0.212,5.01,1,NORMAL,NORMAL,0,0,NORMAL
+DIAG,22,BASELINE_RECOVERY,94,0,1,0
+====== EQUIPMENT MONITOR ======
+Test Window: 23
+Test Amplitude: 0.30 g
+Fault Case: BASELINE_RECOVERY
+MPU Read Attempts: 93
+MPU Read Errors: 0
+DHT Valid: 1
+Injected Delay: 0 ms
+MPU X: 0.00 g | Y: 0.00 g | Z: 1.00 g
+Samples: 93
+Effective Rate: 93.0 Hz
+Avg Interval: 10.85 ms
+Min Interval: 9.71 ms
+Max Interval: 89.28 ms
+--- SYNTHETIC X TEST ---
+Synthetic Min: -0.30 g
+Synthetic Max: 0.30 g
+Synthetic RMS: 0.210 g
+Instant Vibration: NORMAL
+Vibration Status: NORMAL
+Persistence: CLEAR
+Final LED Status: NORMAL
+Measured Period: 199.83 ms
+Estimated Frequency: 5.00 Hz
+===============================
+CSV,23,23569,39.20,50.5,1,NORMAL,0.000,0.000,1.000,1,93,93.0,10.85,9.71,89.28,0.30,0.210,5.00,1,NORMAL,NORMAL,0,0,NORMAL
+DIAG,23,BASELINE_RECOVERY,93,0,1,0
+Temperature: 39.20 C
+Humidity: 50.5 %
+DHT Read Time: 5.61 ms
+Status: NORMAL
+====== EQUIPMENT MONITOR ======
+Test Window: 24
+Test Amplitude: 0.30 g
+Fault Case: BASELINE_RECOVERY
+MPU Read Attempts: 94
+MPU Read Errors: 0
+DHT Valid: 1
+Injected Delay: 0 ms
+MPU X: 0.00 g | Y: 0.00 g | Z: 1.00 g
+Samples: 94
+Effective Rate: 94.0 Hz
+Avg Interval: 10.56 ms
+Min Interval: 9.94 ms
+Max Interval: 63.06 ms
+--- SYNTHETIC X TEST ---
+Synthetic Min: -0.30 g
+Synthetic Max: 0.30 g
+Synthetic RMS: 0.211 g
+Instant Vibration: NORMAL
+Vibration Status: NORMAL
+Persistence: CLEAR
+Final LED Status: NORMAL
+Measured Period: 200.75 ms
+Estimated Frequency: 4.98 Hz
+===============================
+CSV,24,24569,39.20,50.5,1,NORMAL,0.000,0.000,1.000,1,94,94.0,10.56,9.94,63.06,0.30,0.211,4.98,1,NORMAL,NORMAL,0,0,NORMAL
+DIAG,24,BASELINE_RECOVERY,94,0,1,0
+====== EQUIPMENT MONITOR ======
+Test Window: 25
+Test Amplitude: 0.30 g
+Fault Case: BLOCKING_DELAY
+MPU Read Attempts: 85
+MPU Read Errors: 0
+DHT Valid: 1
+Injected Delay: 80 ms
+MPU X: 0.00 g | Y: 0.00 g | Z: 1.00 g
+Samples: 85
+Effective Rate: 85.0 Hz
+Avg Interval: 11.84 ms
+Min Interval: 9.32 ms
+Max Interval: 89.68 ms
+--- SYNTHETIC X TEST ---
+Synthetic Min: -0.30 g
+Synthetic Max: 0.30 g
+Synthetic RMS: 0.208 g
+Instant Vibration: NORMAL
+Vibration Status: NORMAL
+Persistence: CLEAR
+Final LED Status: NORMAL
+Measured Period: 199.33 ms
+Estimated Frequency: 5.02 Hz
+===============================
+CSV,25,25569,39.20,50.5,1,NORMAL,0.000,0.000,1.000,1,85,85.0,11.84,9.32,89.68,0.30,0.208,5.02,1,NORMAL,NORMAL,0,0,NORMAL
+DIAG,25,BLOCKING_DELAY,85,0,1,80
+Temperature: 39.20 C
+Humidity: 50.5 %
+DHT Read Time: 6.05 ms
+Status: NORMAL
+====== EQUIPMENT MONITOR ======
+Test Window: 26
+Test Amplitude: 0.30 g
+Fault Case: BLOCKING_DELAY
+MPU Read Attempts: 87
+MPU Read Errors: 0
+DHT Valid: 1
+Injected Delay: 80 ms
+MPU X: 0.00 g | Y: 0.00 g | Z: 1.00 g
+Samples: 87
+Effective Rate: 87.0 Hz
+Avg Interval: 11.49 ms
+Min Interval: 9.32 ms
+Max Interval: 87.68 ms
+--- SYNTHETIC X TEST ---
+Synthetic Min: -0.30 g
+Synthetic Max: 0.30 g
+Synthetic RMS: 0.209 g
+Instant Vibration: NORMAL
+Vibration Status: NORMAL
+Persistence: CLEAR
+Final LED Status: NORMAL
+Measured Period: 200.00 ms
+Estimated Frequency: 5.00 Hz
+===============================
+CSV,26,26569,39.20,50.5,1,NORMAL,0.000,0.000,1.000,1,87,87.0,11.49,9.32,87.68,0.30,0.209,5.00,1,NORMAL,NORMAL,0,0,NORMAL
+DIAG,26,BLOCKING_DELAY,87,0,1,80
+====== EQUIPMENT MONITOR ======
+Test Window: 27
+Test Amplitude: 0.30 g
+Fault Case: BLOCKING_DELAY
+MPU Read Attempts: 85
+MPU Read Errors: 0
+DHT Valid: 1
+Injected Delay: 80 ms
+MPU X: 0.00 g | Y: 0.00 g | Z: 1.00 g
+Samples: 85
+Effective Rate: 85.0 Hz
+Avg Interval: 11.76 ms
+Min Interval: 9.32 ms
+Max Interval: 88.69 ms
+--- SYNTHETIC X TEST ---
+Synthetic Min: -0.30 g
+Synthetic Max: 0.30 g
+Synthetic RMS: 0.208 g
+Instant Vibration: NORMAL
+Vibration Status: NORMAL
+Persistence: CLEAR
+Final LED Status: NORMAL
+Measured Period: 200.00 ms
+Estimated Frequency: 5.00 Hz
+===============================
+CSV,27,27569,39.20,50.5,1,NORMAL,0.000,0.000,1.000,1,85,85.0,11.76,9.32,88.69,0.30,0.208,5.00,1,NORMAL,NORMAL,0,0,NORMAL
+DIAG,27,BLOCKING_DELAY,85,0,1,80
+Temperature: 39.20 C
+Humidity: 50.5 %
+DHT Read Time: 6.05 ms
+Status: NORMAL
+====== EQUIPMENT MONITOR ======
+Test Window: 28
+Test Amplitude: 0.30 g
+Fault Case: BLOCKING_DELAY
+MPU Read Attempts: 87
+MPU Read Errors: 0
+DHT Valid: 1
+Injected Delay: 80 ms
+MPU X: 0.00 g | Y: 0.00 g | Z: 1.00 g
+Samples: 87
+Effective Rate: 87.0 Hz
+Avg Interval: 11.49 ms
+Min Interval: 9.32 ms
+Max Interval: 87.68 ms
+--- SYNTHETIC X TEST ---
+Synthetic Min: -0.30 g
+Synthetic Max: 0.30 g
+Synthetic RMS: 0.209 g
+Instant Vibration: NORMAL
+Vibration Status: NORMAL
+Persistence: CLEAR
+Final LED Status: NORMAL
+Measured Period: 200.00 ms
+Estimated Frequency: 5.00 Hz
+===============================
+CSV,28,28569,39.20,50.5,1,NORMAL,0.000,0.000,1.000,1,87,87.0,11.49,9.32,87.68,0.30,0.209,5.00,1,NORMAL,NORMAL,0,0,NORMAL
+DIAG,28,BLOCKING_DELAY,87,0,1,80
+====== EQUIPMENT MONITOR ======
+Test Window: 29
+Test Amplitude: 0.30 g
+Fault Case: BLOCKING_DELAY
+MPU Read Attempts: 85
+MPU Read Errors: 0
+DHT Valid: 1
+Injected Delay: 80 ms
+MPU X: 0.00 g | Y: 0.00 g | Z: 1.00 g
+Samples: 85
+Effective Rate: 85.0 Hz
+Avg Interval: 11.76 ms
+Min Interval: 9.32 ms
+Max Interval: 88.68 ms
+--- SYNTHETIC X TEST ---
+Synthetic Min: -0.30 g
+Synthetic Max: 0.30 g
+Synthetic RMS: 0.208 g
+Instant Vibration: NORMAL
+Vibration Status: NORMAL
+Persistence: CLEAR
+Final LED Status: NORMAL
+Measured Period: 200.00 ms
+Estimated Frequency: 5.00 Hz
+===============================
+CSV,29,29569,39.20,50.5,1,NORMAL,0.000,0.000,1.000,1,85,85.0,11.76,9.32,88.68,0.30,0.208,5.00,1,NORMAL,NORMAL,0,0,NORMAL
+DIAG,29,BLOCKING_DELAY,85,0,1,80
+Temperature: 39.20 C
+Humidity: 50.5 %
+DHT Read Time: 5.62 ms
+Status: NORMAL
+====== EQUIPMENT MONITOR ======
+Test Window: 30
+Test Amplitude: 0.30 g
+Fault Case: BASELINE_RECOVERY
+MPU Read Attempts: 94
+MPU Read Errors: 0
+DHT Valid: 1
+Injected Delay: 0 ms
+MPU X: 0.00 g | Y: 0.00 g | Z: 1.00 g
+Samples: 94
+Effective Rate: 94.0 Hz
+Avg Interval: 10.56 ms
+Min Interval: 9.70 ms
+Max Interval: 63.30 ms
+--- SYNTHETIC X TEST ---
+Synthetic Min: -0.30 g
+Synthetic Max: 0.30 g
+Synthetic RMS: 0.211 g
+Instant Vibration: NORMAL
+Vibration Status: NORMAL
+Persistence: CLEAR
+Final LED Status: NORMAL
+Measured Period: 200.75 ms
+Estimated Frequency: 4.98 Hz
+===============================
+CSV,30,30569,39.20,50.5,1,NORMAL,0.000,0.000,1.000,1,94,94.0,10.56,9.69,63.30,0.30,0.211,4.98,1,NORMAL,NORMAL,0,0,NORMAL
+DIAG,30,BASELINE_RECOVERY,94,0,1,0
+====== EQUIPMENT MONITOR ======
+Test Window: 31
+Test Amplitude: 0.30 g
+Fault Case: BASELINE_RECOVERY
+MPU Read Attempts: 93
+MPU Read Errors: 0
+DHT Valid: 1
+Injected Delay: 0 ms
+MPU X: 0.00 g | Y: 0.00 g | Z: 1.00 g
+Samples: 93
+Effective Rate: 93.0 Hz
+Avg Interval: 10.84 ms
+Min Interval: 9.67 ms
+Max Interval: 88.31 ms
+--- SYNTHETIC X TEST ---
+Synthetic Min: -0.30 g
+Synthetic Max: 0.30 g
+Synthetic RMS: 0.210 g
+Instant Vibration: NORMAL
+Vibration Status: NORMAL
+Persistence: CLEAR
+Final LED Status: NORMAL
+Measured Period: 199.67 ms
+Estimated Frequency: 5.01 Hz
+===============================
+CSV,31,31569,39.20,50.5,1,NORMAL,0.000,0.000,1.000,1,93,93.0,10.84,9.67,88.32,0.30,0.210,5.01,1,NORMAL,NORMAL,0,0,NORMAL
+DIAG,31,BASELINE_RECOVERY,93,0,1,0
+Temperature: 39.20 C
+Humidity: 50.5 %
+DHT Read Time: 5.61 ms
+Status: NORMAL
+====== EQUIPMENT MONITOR ======
+Test Window: 32
+Test Amplitude: 0.30 g
+Fault Case: BASELINE_RECOVERY
+MPU Read Attempts: 94
+MPU Read Errors: 0
+DHT Valid: 1
+Injected Delay: 0 ms
+MPU X: 0.00 g | Y: 0.00 g | Z: 1.00 g
+Samples: 94
+Effective Rate: 94.0 Hz
+Avg Interval: 10.56 ms
+Min Interval: 9.94 ms
+Max Interval: 63.06 ms
+--- SYNTHETIC X TEST ---
+Synthetic Min: -0.30 g
+Synthetic Max: 0.30 g
+Synthetic RMS: 0.211 g
+Instant Vibration: NORMAL
+Vibration Status: NORMAL
+Persistence: CLEAR
+Final LED Status: NORMAL
+Measured Period: 200.75 ms
+Estimated Frequency: 4.98 Hz
+===============================
+CSV,32,32569,39.20,50.5,1,NORMAL,0.000,0.000,1.000,1,94,94.0,10.56,9.94,63.06,0.30,0.211,4.98,1,NORMAL,NORMAL,0,0,NORMAL
+DIAG,32,BASELINE_RECOVERY,94,0,1,0
+====== EQUIPMENT MONITOR ======
+Test Window: 33
+Test Amplitude: 0.30 g
+Fault Case: BASELINE_RECOVERY
+MPU Read Attempts: 93
+MPU Read Errors: 0
+DHT Valid: 1
+Injected Delay: 0 ms
+MPU X: 0.00 g | Y: 0.00 g | Z: 1.00 g
+Samples: 93
+Effective Rate: 93.0 Hz
+Avg Interval: 10.83 ms
+Min Interval: 9.64 ms
+Max Interval: 87.36 ms
+--- SYNTHETIC X TEST ---
+Synthetic Min: -0.30 g
+Synthetic Max: 0.30 g
+Synthetic RMS: 0.210 g
+Instant Vibration: NORMAL
+Vibration Status: NORMAL
+Persistence: CLEAR
+Final LED Status: NORMAL
+Measured Period: 199.50 ms
+Estimated Frequency: 5.01 Hz
+===============================
+CSV,33,33569,39.20,50.5,1,NORMAL,0.000,0.000,1.000,1,93,93.0,10.83,9.64,87.36,0.30,0.210,5.01,1,NORMAL,NORMAL,0,0,NORMAL
+DIAG,33,BASELINE_RECOVERY,93,0,1,0
+Temperature: 39.20 C
+Humidity: 50.5 %
+DHT Read Time: 5.61 ms
+Status: NORMAL
+====== EQUIPMENT MONITOR ======
+Test Window: 34
+Test Amplitude: 0.30 g
+Fault Case: BASELINE_RECOVERY
+MPU Read Attempts: 94
+MPU Read Errors: 0
+DHT Valid: 1
+Injected Delay: 0 ms
+MPU X: 0.00 g | Y: 0.00 g | Z: 1.00 g
+Samples: 94
+Effective Rate: 94.0 Hz
+Avg Interval: 10.56 ms
+Min Interval: 9.66 ms
+Max Interval: 63.34 ms
+--- SYNTHETIC X TEST ---
+Synthetic Min: -0.30 g
+Synthetic Max: 0.30 g
+Synthetic RMS: 0.211 g
+Instant Vibration: NORMAL
+Vibration Status: NORMAL
+Persistence: CLEAR
+Final LED Status: NORMAL
+Measured Period: 200.75 ms
+Estimated Frequency: 4.98 Hz
+===============================
+CSV,34,34569,39.20,50.5,1,NORMAL,0.000,0.000,1.000,1,94,94.0,10.56,9.66,63.34,0.30,0.211,4.98,1,NORMAL,NORMAL,0,0,NORMAL
+DIAG,34,BASELINE_RECOVERY,94,0,1,0
+FAULT TEST COMPLETE - WINDOW 34
+====== EQUIPMENT MONITOR ======
+Test Window: 35
+Test Amplitude: 0.30 g
+Fault Case: BASELINE_RECOVERY
+MPU Read Attempts: 93
+MPU Read Errors: 0
+DHT Valid: 1
+Injected Delay: 0 ms
+MPU X: 0.00 g | Y: 0.00 g | Z: 1.00 g
+Samples: 93
+Effective Rate: 93.0 Hz
+Avg Interval: 10.83 ms
+Min Interval: 9.53 ms
+Max Interval: 87.47 ms
+--- SYNTHETIC X TEST ---
+Synthetic Min: -0.30 g
+Synthetic Max: 0.30 g
+Synthetic RMS: 0.210 g
+Instant Vibration: NORMAL
+Vibration Status: NORMAL
+Persistence: CLEAR
+Final LED Status: NORMAL
+Measured Period: 199.50 ms
+Estimated Frequency: 5.01 Hz
+===============================
+CSV,35,35569,39.20,50.5,1,NORMAL,0.000,0.000,1.000,1,93,93.0,10.83,9.53,87.47,0.30,0.210,5.01,1,NORMAL,NORMAL,0,0,NORMAL
+DIAG,35,BASELINE_RECOVERY,93,0,1,0
+Temperature: 39.20 C
+Humidity: 50.5 %
+DHT Read Time: 5.62 ms
+Status: NORMAL
+====== EQUIPMENT MONITOR ======
+Test Window: 36
+Test Amplitude: 0.30 g
+Fault Case: BASELINE_RECOVERY
+MPU Read Attempts: 94
+MPU Read Errors: 0
+DHT Valid: 1
+Injected Delay: 0 ms
+MPU X: 0.00 g | Y: 0.00 g | Z: 1.00 g
+Samples: 94
+Effective Rate: 94.0 Hz
+Avg Interval: 10.56 ms
+Min Interval: 9.66 ms
+Max Interval: 63.34 ms
+--- SYNTHETIC X TEST ---
+Synthetic Min: -0.30 g
+Synthetic Max: 0.30 g
+Synthetic RMS: 0.211 g
+Instant Vibration: NORMAL
+Vibration Status: NORMAL
+Persistence: CLEAR
+Final LED Status: NORMAL
+Measured Period: 200.75 ms
+Estimated Frequency: 4.98 Hz
+===============================
+CSV,36,36569,39.20,50.5,1,NORMAL,0.000,0.000,1.000,1,94,94.0,10.56,9.66,63.34,0.30,0.211,4.98,1,NORMAL,NORMAL,0,0,NORMAL
+DIAG,36,BASELINE_RECOVERY,94,0,1,0
+====== EQUIPMENT MONITOR ======
+Test Window: 37
+Test Amplitude: 0.30 g
+Fault Case: BASELINE_RECOVERY
+MPU Read Attempts: 93
+MPU Read Errors: 0
+DHT Valid: 1
+Injected Delay: 0 ms
+MPU X: 0.00 g | Y: 0.00 g | Z: 1.00 g
+Samples: 93
+Effective Rate: 93.0 Hz
+Avg Interval: 10.83 ms
+Min Interval: 9.65 ms
+Max Interval: 87.35 ms
+--- SYNTHETIC X TEST ---
+Synthetic Min: -0.30 g
+Synthetic Max: 0.30 g
+Synthetic RMS: 0.210 g
+Instant Vibration: NORMAL
+Vibration Status: NORMAL
+Persistence: CLEAR
+Final LED Status: NORMAL
+Measured Period: 199.50 ms
+Estimated Frequency: 5.01 Hz
+===============================
+CSV,37,37569,39.20,50.5,1,NORMAL,0.000,0.000,1.000,1,93,93.0,10.83,9.65,87.35,0.30,0.210,5.01,1,NORMAL,NORMAL,0,0,NORMAL
+DIAG,37,BASELINE_RECOVERY,93,0,1,0
+```

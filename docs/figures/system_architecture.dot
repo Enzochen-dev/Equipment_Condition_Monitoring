@@ -1,0 +1,6 @@
+digraph G { graph [bgcolor="white",pad="0.1",nodesep="0.25",ranksep="0.3"]; node [shape=box,style="rounded,filled",fillcolor="#eef4f8",color="#54728a",fontname="DejaVu Sans",fontsize=12,margin="0.14,0.10"]; edge [color="#54728a",fontname="DejaVu Sans",fontsize=10];rankdir=TB; {rank=same; d [label="DHT22
+Temperature / RH"]; m [label="MPU6050
+I2C acceleration"]; s [label="5 Hz synthetic
+test signal"];} e [label="ESP32: acquisition + RMS + validity"]; {rank=same; a [label="Alarm logic
+Persistence + temperature"]; r [label="Serial CSV / DIAG"]; } {rank=same; l [label="LED status"]; p [label="Offline Python
+Charts + events"]; } d->e;m->e;s->e;e->a;e->r;a->l;a->r;r->p [label="manual capture / extract"];}

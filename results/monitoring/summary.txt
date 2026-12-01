@@ -1,0 +1,13 @@
+Windows: 23
+Time span: 22.000 s between first and last records
+Invalid DHT windows: 1
+Mean sampling rate: 95.65 Hz
+Sampling rate range: 94.00 - 100.00 Hz
+Mean window-average interval: 10.457 ms
+Largest recorded interval: 69.64 ms (Window 19)
+Estimated vibration frequency range: 4.94 - 5.02 Hz
+Instant non-normal windows: 10
+Confirmed non-normal windows: 4
+Confirmed event windows: [11, 18]
+RMS and vibration frequency describe the synthetic test signal, not measured mechanical vibration.
+Thresholds and persistence rules are demonstration settings, not industrial safety standards.

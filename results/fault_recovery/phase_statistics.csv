@@ -1,0 +1,9 @@
+﻿phase,first_window,last_window,windows,mpu_attempts,mpu_errors,mpu_successes,mpu_error_pct,invalid_dht_windows,no_data_windows,mean_rate_hz,mean_avg_interval_ms,mean_max_interval_ms,largest_interval_ms
+Baseline,1,5,5,474,0,474,0.0000,1,1,94.8000,10.5560,62.2700,89.2300
+I2C failure,6,9,4,381,381,0,100.0000,0,4,0.0000,nan,nan,nan
+I2C recovery,10,13,4,376,0,376,0.0000,0,0,94.0000,10.5625,62.7950,89.3100
+DHT failure,14,19,6,562,0,562,0.0000,6,6,93.6667,10.6733,73.5250,86.8600
+Before blocking,20,24,5,468,0,468,0.0000,0,0,93.6000,10.6740,73.4100,89.2800
+Blocking delay,25,29,5,429,0,429,0.0000,0,0,85.8000,11.6680,88.4820,89.6800
+After blocking,30,34,5,468,0,468,0.0000,0,0,93.6000,10.6700,73.0760,88.3200
+Extended recovery,35,37,3,280,0,280,0.0000,0,0,93.3333,10.7400,79.3867,87.4700

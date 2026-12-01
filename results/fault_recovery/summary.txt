@@ -1,0 +1,13 @@
+Windows: 37 (planned 1-34; extra recovery 35-37)
+Time span: 36.000 s between first and last reports
+I2C failure: 381/381 failed reads; recovery: 376/376 successful reads
+DHT failure: 6 invalid windows; 562/562 successful MPU reads; valid again at W20
+Blocking mean rate: 93.6 -> 85.8 -> 93.6 Hz
+Relative rate decrease: 8.33%
+Mean window-average intervals: 10.674 / 11.668 / 10.670 ms
+Mean per-window maximum intervals: 73.410 / 88.482 / 73.076 ms
+Largest recorded interval: 89.68 ms (W25)
+NO DATA windows: 11 (includes startup W1)
+Fault transitions: 6
+Limits: synthetic RMS; simulated intentional faults; no physical equipment or industrial safety validation.
+The blocking experiment does not identify the root cause of pre-existing sampling jitter.

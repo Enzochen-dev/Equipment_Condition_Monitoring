@@ -1,0 +1,7 @@
+digraph G { graph [bgcolor="white",pad="0.1",nodesep="0.25",ranksep="0.3"]; node [shape=box,style="rounded,filled",fillcolor="#eef4f8",color="#54728a",fontname="DejaVu Sans",fontsize=12,margin="0.14,0.10"]; edge [color="#54728a",fontname="DejaVu Sans",fontsize=10];rankdir=TB; {rank=same; a [label="Wokwi
+Serial output"]; b [label="Saved text
+CSV + DIAG"]; c [label="extract_serial_data.py
+Validate / merge by window"];} {rank=same; f [label="10 charts
+Events + summaries"]; e [label="Python analyses
+Separate experiments"]; d [label="Processed CSV
+24 or 28 fields"];} a->b [label="manual capture"];b->c;c->d;d->e [constraint=false];e->f [constraint=false]; f->e->d [style=invis];}

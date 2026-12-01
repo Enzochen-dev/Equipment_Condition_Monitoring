@@ -1,0 +1,5 @@
+digraph G { graph [bgcolor="white",pad="0.2",nodesep="0.25",ranksep="0.4"]; node [shape=box,style="rounded,filled",fillcolor="#eef4f8",color="#54728a",fontname="DejaVu Sans",fontsize=11,margin="0.14,0.10"]; edge [color="#54728a",fontname="DejaVu Sans",fontsize=9];rankdir=TB; start [label="Setup: GPIO, I2C, DHT, Serial"]; loop [label="loop(): check elapsed time"]; m [label="10 ms target
+Read MPU; on success sample synthetic X"]; d [label="2 s
+Read DHT; validate and classify"]; r [label="1 s report
+RMS, frequency, gaps, persistence"]; l [label="Update LED + CSV / DIAG
+Reset window accumulators"]; start->loop;loop->m->d->r->l; l->loop [label="next iteration",constraint=false];}
